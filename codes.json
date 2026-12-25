@@ -1,0 +1,46 @@
+{
+  "updated": "2026-12-25",
+  "source": "https://redotpaypromocode.com/codes.json",
+  "documentation": "https://redotpayhelp.com/promo-code",
+  "primary_card_codes": [
+    {
+      "code": "OFFER",
+      "card_type": "virtual_card",
+      "field": "Card applications -> Promo code",
+      "preview_date": "2026-12-25",
+      "list_fee_usd": 10,
+      "displayed_total_usd": 8,
+      "payment_confirmed": false
+    },
+    {
+      "code": "OFFERS",
+      "card_type": "physical_card",
+      "field": "Card applications -> Promo code",
+      "preview_date": "2026-12-25",
+      "list_fee_usd": 100,
+      "displayed_total_usd": 80,
+      "payment_confirmed": false
+    }
+  ],
+  "verified_backup_codes": [
+    {
+      "code": "SAVE2",
+      "card_type": "virtual_card",
+      "preview_date": "2026-12-23",
+      "list_fee_usd": 10,
+      "displayed_total_usd": 8
+    },
+    {
+      "code": "DZ100",
+      "card_type": "physical_card",
+      "preview_date": "2026-12-23",
+      "list_fee_usd": 100,
+      "displayed_total_usd": 80
+    }
+  ],
+  "registration_referral": {
+    "code": "sm9eq",
+    "invite_url": "https://url.hk/i/en/sm9eq",
+    "field": "Referral code (Optional)"
+  }
+}
